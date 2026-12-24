@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.4](https://github.com/SepineTam/dsh-better-shortcut/compare/v1.0.3...v1.0.4) (2026-12-24)
+
+
+### Bug Fixes
+
+* **client:** blend hint overlay with translucent macOS sidebar ([04a5459](https://github.com/SepineTam/dsh-better-shortcut/commit/04a5459eaf5c659e74cf72c992a67ebe9db7c7d3))
+* **client:** hide host row trailing metadata behind hint overlay ([020257a](https://github.com/SepineTam/dsh-better-shortcut/commit/020257a4d3b06545c7e896b1b089e2326b92f483))
+* **client:** overlay keycap hints without changing row layout ([2b30803](https://github.com/SepineTam/dsh-better-shortcut/commit/2b3080390553e51ea2f6eb9753089613f252afa1))
+
 ## [1.0.3](https://github.com/SepineTam/dsh-better-shortcut/compare/v1.0.2...v1.0.3) (2026-12-22)
 
 
